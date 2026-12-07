@@ -1,0 +1,84 @@
+
+============================================================
+Tarih: 07.12.2026 14:00:02
+Soru: nasılsın
+Cevap: Bu bilgi kurum belgesinde bulunmamaktadir.
+Kullanilan kaynaklar:
+============================================================
+
+============================================================
+Tarih: 07.12.2026 14:00:21
+Soru: Sorunuz: Yari zamanli personelin calisma saatleri nedir?
+Cevap: Bu bilgi kurum belgesinde bulunmamaktadir.
+Kullanilan kaynaklar:
+============================================================
+
+============================================================
+Tarih: 07.12.2026 14:01:00
+Soru: Yari zamanli personelin calisma saatleri nedir?
+Cevap: Bu bilgi kurum belgesinde bulunmamaktadir.
+Kullanilan kaynaklar:
+============================================================
+
+============================================================
+Tarih: 07.12.2026 14:01:31
+Soru: Yarı zamanlı personelin çalışma saatleri nedir?
+Cevap: Gemini API baglantisinda hata olustu.
+Kullanilan kaynaklar:
+Parca 1 - Benzerlik: 0.3591
+Parca 2 - Benzerlik: 0.3080
+============================================================
+
+============================================================
+Tarih: 07.12.2026 14:03:15
+Soru: Yarı zamanlı personelin çalışma saatleri nedir?
+Cevap: Gemini API baglantisinda hata olustu.
+Kullanilan kaynaklar:
+Parca 1 - Benzerlik: 0.3591
+Parca 2 - Benzerlik: 0.3080
+============================================================
+
+============================================================
+Tarih: 07.12.2026 14:03:32
+Soru: Yarı zamanlı personelin çalışma saatleri nedir?
+Cevap: Gemini API baglantisinda hata olustu.
+Kullanilan kaynaklar:
+Parca 1 - Benzerlik: 0.3591
+Parca 2 - Benzerlik: 0.3080
+============================================================
+
+============================================================
+Tarih: 07.12.2026 14:03:40
+Soru: arı zamanlı personelin çalışma saatleri nedir?
+Cevap: Gemini API baglantisinda hata olustu.
+Kullanilan kaynaklar:
+Parca 2 - Benzerlik: 0.3080
+Parca 1 - Benzerlik: 0.2553
+============================================================
+
+============================================================
+Tarih: 07.12.2026 14:04:00
+Soru: Yarı zamanlı personelin çalışma saatleri nedir?
+Cevap: Gemini API baglantisinda hata olustu.
+Kullanilan kaynaklar:
+Parca 1 - Benzerlik: 0.3591
+Parca 2 - Benzerlik: 0.3080
+============================================================
+
+============================================================
+Tarih: 07.12.2026 14:07:49
+Soru: Yarı zamanlı personelin çalışma saatleri nedir?
+Cevap: Yarı zamanlı personelin çalışma saatleri 09:00-13:00 arasındadır.
+Kullanilan kaynaklar:
+Parca 1 - Benzerlik: 0.3591
+Parca 2 - Benzerlik: 0.3080
+============================================================
+
+============================================================
+Tarih: 07.12.2026 14:11:05
+Soru: Yarı zamanlı personelin çalışma saatleri nedir?
+Cevap: Yarı zamanlı personelin çalışma saatleri 09:00-13:00 arasındadır.
+Kullanilan kaynaklar:
+Parca 1 - Benzerlik: 0.3591
+Parca 2 - Benzerlik: 0.3080
+============================================================
